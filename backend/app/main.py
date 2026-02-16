@@ -10,7 +10,7 @@ app = FastAPI(title="Autonomous Support Bot")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],  # In production, replace with specific frontend URL
-    allow_credentials=True,
+    allow_credentials=False, # Must be False for wildcard origins in some browsers
     allow_methods=["*"],
     allow_headers=["*"],
 )
